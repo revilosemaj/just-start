@@ -61,24 +61,30 @@ npm run lint     # ESLint
 
 ```
 app/
-  (home)/page.tsx       # Main page — scroll & section state
-  globals.css           # Global styles & section utilities
-  layout.tsx            # Root layout & font config
+  page.tsx              # Home page — composes all sections
+  layout.tsx            # Root layout, font, metadata & providers
+  globals.css           # Global styles (Tailwind CSS 4)
+  opengraph-image.tsx   # Generated Open Graph image
+  robots.ts / sitemap.ts
 
 components/
-  Nav.tsx               # Fixed navigation bar
-  FullScreenMenu.tsx    # Mobile full-screen menu
-  Footer.tsx            # Footer with contact info & socials
-  ScrollToTopButton.tsx # Scroll-to-top button
-  page-layouts/
-    Hero.tsx
-    Services.tsx
-    Projects.tsx
-    WorkExperience.tsx
-    Testimonials.tsx
-    EducationSkills.tsx
-    Contact.tsx
+  Header.tsx            # Fixed navigation & menu
+  Hero.tsx
+  Services.tsx
+  Portfolio.tsx
+  Experience.tsx
+  Testimonials.tsx
+  Education.tsx
+  Contact.tsx           # EmailJS contact form
+  Footer.tsx
+  Preloader.tsx         # Intro loading animation
+  SmoothScroll.tsx      # Lenis smooth scroll synced with GSAP
+  ScrollTop.tsx         # Scroll-to-top button
+  AppState.tsx          # Shared app state context
+  ui.tsx                # Small shared UI pieces
 
 lib/
-  content.ts            # All text content — edit here
+  data.ts               # All text content — edit here
+  gsap.ts               # GSAP setup & shared motion tokens
+  lenis.ts              # Shared Lenis instance & scroll helpers
 ```

@@ -47,6 +47,13 @@ export const services = [
 export const projects = [
   {
     category: "Application Development",
+    title: "GG Labs — Game Control Console",
+    tags: ["Next.js", "TypeScript", "NestJS", "Back-office"],
+    href: "https://gglabs.gg/en/",
+    image: "/images/portfolio-gglabs.png",
+  },
+  {
+    category: "Application Development",
     title: "Feiwin Admin Dashboard",
     tags: ["Next.js", "TypeScript", "Redux", "Sass", "Next-intl"],
     href: "https://admin-h5.feiwin.dev/",
@@ -90,6 +97,13 @@ export const projects = [
 ];
 
 export const experience = [
+  {
+    role: "Senior Fullstack Engineer",
+    company: "Quantum Softlab Corp",
+    period: "Jun 2026 - Present",
+    body: "Engineered and scaled a multi-brand platform end to end — NestJS APIs backed by Prisma, MySQL, MongoDB, Redis and RabbitMQ, alongside Next.js and React 19 front ends for admin dashboards, an agent portal and several white-label customer sites. Delivered core features including OTP two-factor authentication, wallet and transaction flows, crypto payment integration, real-time updates over Server-Sent Events and Telegram bot integrations, with multilingual support via Next-intl. Streamlined releases to staging and production using PM2, Nginx and AWS CodeDeploy, while upholding code quality through strict TypeScript, Zod validation and Playwright end-to-end tests.",
+    tags: ["Next.js", "React", "TypeScript", "NestJS", "Prisma", "MySQL", "MongoDB", "Redis", "RabbitMQ", "Zustand", "Zod", "Playwright", "AWS", "Nginx"],
+  },
   {
     role: "Senior Web Developer(ReactJS/NextJS)",
     company: "Feiwin (Independent Contractor)",
